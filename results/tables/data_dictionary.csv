@@ -1,15 +1,15 @@
-Column,Meaning
-Loan_ID,Loan ID
-Gender,Male or Female
-Married,Married or not
-Dependents,Number of dependents
-Education,Graduate or Not Graduate
-Self_Employed,Self-employed or not
-ApplicantIncome,Applicant income
-CoapplicantIncome,Co-applicant income
-LoanAmount,Loan amount
-Loan_Amount_Term,Loan term in months
-Credit_History,"1 = good credit history, 0 = poor"
-Property_Area,Urban / Semiurban / Rural
-Loan_Status,"Y = approved, N = rejected (target)"
-source,From train file or test file
+Column,Meaning,Missing Values
+Loan_ID,Unique loan/application identifier,0
+Gender,Applicant gender,24
+Married,Marital status,3
+Dependents,Number of dependents (3+ means three or more),25
+Education,Graduate or not graduate,0
+Self_Employed,Whether the applicant is self-employed,55
+ApplicantIncome,Applicant income,0
+CoapplicantIncome,Co-applicant income,0
+LoanAmount,Requested loan amount (dataset units),27
+Loan_Amount_Term,Loan repayment term in months,20
+Credit_History,"Credit history indicator (1 = good, 0 = poor)",79
+Property_Area,"Urban, semiurban, or rural property area",0
+Loan_Status,"Target: Y = approved, N = rejected",367
+source,Indicates whether the row came from train or test data,0
