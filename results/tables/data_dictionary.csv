@@ -1,0 +1,15 @@
+Column,Meaning
+Loan_ID,Loan ID
+Gender,Male or Female
+Married,Married or not
+Dependents,Number of dependents
+Education,Graduate or Not Graduate
+Self_Employed,Self-employed or not
+ApplicantIncome,Applicant income
+CoapplicantIncome,Co-applicant income
+LoanAmount,Loan amount
+Loan_Amount_Term,Loan term in months
+Credit_History,"1 = good credit history, 0 = poor"
+Property_Area,Urban / Semiurban / Rural
+Loan_Status,"Y = approved, N = rejected (target)"
+source,From train file or test file
