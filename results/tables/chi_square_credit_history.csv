@@ -1,2 +1,2 @@
-chi2,p_value,dof
-174.63729658142535,7.184759548750746e-40,1
+chi2,dof,p_value,decision
+174.6373,1,7.184759548750746e-40,Reject H0. There is evidence of an association.
