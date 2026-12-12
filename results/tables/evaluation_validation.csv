@@ -1,0 +1,8 @@
+Model,Accuracy,Precision,Recall,F1_Approved,F1_Rejected,Macro_F1,False_Approvals,False_Rejections
+Logistic_Regression,0.837,0.8077,1.0,0.8936,0.6512,0.7724,15,0
+Random_Forest_Tuned,0.837,0.8077,1.0,0.8936,0.6512,0.7724,15,0
+Gradient_Boosting_Tuned,0.837,0.8077,1.0,0.8936,0.6512,0.7724,15,0
+Random_Forest,0.8043,0.8358,0.8889,0.8615,0.6667,0.7641,11,7
+Gradient_Boosting,0.8152,0.8194,0.9365,0.8741,0.6531,0.7636,13,4
+Decision_Tree,0.7065,0.8103,0.746,0.7769,0.5714,0.6741,11,16
+Dummy_Baseline,0.6848,0.6848,1.0,0.8129,0.0,0.4065,29,0
