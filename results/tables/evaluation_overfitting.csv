@@ -1,0 +1,9 @@
+Model_File,Train_F1,Validation_F1,Gap
+best_overall_model,0.867,0.8936,-0.0267
+decision_tree,1.0,0.7769,0.2231
+dummy_baseline,0.8149,0.8129,0.002
+gradient_boosting,0.9188,0.8741,0.0447
+gradient_boosting_tuned,0.8703,0.8936,-0.0233
+logistic_regression,0.867,0.8936,-0.0267
+random_forest,1.0,0.8615,0.1385
+random_forest_tuned,0.8687,0.8936,-0.025
